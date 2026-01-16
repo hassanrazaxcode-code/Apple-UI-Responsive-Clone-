@@ -1,0 +1,379 @@
+@media screen and (min-width: 0px) and (max-width: 769px) {
+    /* header */
+
+.navbar {
+    height: 48px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    background-color: rgba(255, 255, 255, 0.95);
+    margin-bottom: 20px;
+    padding: 10px 0;
+    position: fixed;
+    top: 0;
+}
+
+.nav-ul {
+    display: none;   
+}
+
+.nav-img {
+    display: flex;
+    justify-content: flex-start;
+    
+}
+.logo {
+    flex-grow: 1;
+}
+
+
+
+.nav-menu {
+    display: block;
+    margin-right: 20px;
+}
+
+
+/* main section */
+
+/* hero section */
+
+.hero-section {
+    background-image: url(./assets/mbl_hero_banner.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    margin-bottom: 15px;
+    width: 100%;
+    height: 85vh;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    overflow: hidden;
+
+}
+
+.heading {
+    font-size: 2rem;
+    font-weight: 600;
+    margin-top: 50px;
+}
+
+.sub-heading {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: .85rem;
+    font-weight: 400;
+    flex-wrap: wrap;
+}
+
+.h-button-1 {
+    background-color: #0071E3; 
+    color:white;
+    /* padding: 7px 15px;
+    margin-top: 20px; */
+    width: 103.85px;
+    height: 35.6px;
+    border-radius: 30px;
+    border: none;
+    margin-right: 20px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.h-button-2 {
+    background-color: rgba(255, 255, 255, 0.088); 
+    color:#0071E3;
+    /* padding: 7px 15px;
+    margin: 20px 0px 0px 10px; */
+    width: 112.09px;
+    height: 35.6px;
+    border-radius: 30px;
+    border: 0.5px solid #0071e3;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.button:hover {
+    background-color: #0071E3;
+    color: white;
+}
+
+.hero-section-2{
+    background-image: url(./assets/airpod.jpg);
+    background-repeat: repeat;
+    background-position: center;
+    margin-bottom: 10px;
+    width: 99vw;
+    height: 80vh;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.hero-section-3{
+    background-image: url(./assets/all-watches.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    margin-bottom: 15px;
+    width: 99vw;
+    height: 80vh;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.hero-watches-logo {
+    height: 3vh;
+    width: 30vw;
+    margin: 30px 0px 10px 0px;
+}
+
+/* card section */
+
+.card {
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+}
+
+.card-img{
+    width: 100vw;
+    height: 79vh;
+    background-color: #0071E3;
+}
+
+.card-1 {
+    background-image: url(./assets/ipad.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 15px; 
+}
+
+.card-1 img {
+    width: 20vw;
+    height: 4vh;
+    margin: 30px 0px 10px 0px;
+}
+
+.card-2 {
+    background-image: url(./assets/macbook-card.jpeg);
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.c-heading {
+    font-size: 40px;
+    font-weight: 600;
+    margin-top: 20px;
+}
+
+.c-sub-heading {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+}
+
+.c-button-1 {
+    background-color: #0071E3; 
+    color:white;
+    padding: 8px 15px;
+    margin-top: 20px;
+    width: 103.85px;
+    height: 37.6px;
+    border-radius: 30px;
+    border: none;
+    margin-right: 20px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.c-button-2 {
+    background-color: rgba(255, 255, 255, 0.088); 
+    color:#0076DF;
+    padding: 8px 15px;
+    width: 59.6px;
+    height: 37.6px;
+    border-radius: 30px;
+    border: 0.5px solid #0071E3;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.card-3 {
+    background-image: url(./assets/ipad-card.jpeg);
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 15px; 
+}
+
+.card-4 {
+    background-image: url(./assets/homepod-card.jpeg);
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 15px; 
+}
+
+.card-5 {
+    background-image: url(./assets/trade-card.jpeg);
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 15px; 
+}
+
+.card-5 img {
+    width: 30vw;
+    height: 5vh;
+    margin: 20px 0px 10px 0px;
+}
+
+.card-5 .c-button-1 {
+    background-color: #0071E3; 
+    color:white;
+    padding: 8px 15px;
+    margin-top: 20px;
+    width: 145px;
+    height: 37.6px;
+    border-radius: 30px;
+    border: none;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.card-5 sup {
+    font-size: small;
+    font-weight: 500;
+}
+
+.card-6 {
+    background-image: url(./assets/apple-card-card.jpeg);
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.card-6 .c-button-2 {
+    background-color: rgba(255, 255, 255, 0.088); 
+    color:#0076DF;
+    padding: 8px 15px;
+    width: 98.2px;
+    height: 37.6px;
+    border-radius: 30px;
+    border: 0.5px solid #0071E3;
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+.button:hover {
+    background-color: #0071E3;
+    color: white;
+}
+
+.card-6 img {
+    width: 25vw;
+    height: 5vh;
+    margin: 20px 0px 10px 0px;
+}
+
+/* footer */
+
+.apple-footer {
+    display: none;
+}
+
+.apple-mbl-footer {
+    display: block;
+}
+
+.footer-mb {
+    color: white;
+    display: grid;
+    justify-content: center;
+}
+.footer-ul-one {    
+    margin-top: 17px;
+    border-bottom:0.5px solid white ;
+
+}
+
+.footer-ul-one li {
+    display: grid;
+    margin-top: 9.6px;
+    font-size: 12px;
+    line-height: 15px;
+    letter-spacing: 0.5px;   
+}
+
+li a {
+    text-decoration: none;
+    color: white;
+}
+
+.footer-ul-one span {
+    margin-bottom: 10px;
+    font-size: 12px;
+    line-height: 15px;
+    letter-spacing: 0.5px;
+}
+
+.foot-option-1 {
+    font-size: 13px;
+    font-weight: 600;
+    border-bottom: 0.1px solid white;
+    height: 40px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    margin-top: 5px;
+}
+.space{
+    margin-top: 20px;
+}
+.foot-option-1 p {
+    flex-grow: 1;
+}
+
+.foot-end {
+    display: flex;
+    justify-content: center;
+     font-size: 12px;
+    line-height: 15px;
+    letter-spacing: 0.5px; 
+    margin-top: 30px;
+}
+
+.foot-end span {
+    color: #2997ff;
+    text-decoration: underline;
+}
+
+.foot-end-2 {
+    margin-top: 20px;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+}
